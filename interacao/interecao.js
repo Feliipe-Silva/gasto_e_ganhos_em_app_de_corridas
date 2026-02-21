@@ -1,7 +1,4 @@
 //--------------------------
-//--------------------------
-
-
 
 function calcular() {
   let ap_99pop = document.getElementById('ap_99pop');
@@ -44,22 +41,16 @@ function calcular() {
 };
 
 
-
 // Seleciona o elemento HTML onde a data será exibida pelo seu ID
 const dataAtualElemento = document.getElementById('data_atual');
 
 function exibirDataAtual() {
   const hoje = new Date();
 
-  // Opções para formatar a data (você pode personalizar isso)
   const opcoes = {
     year: 'numeric',
-    month: 'long', // 'numeric', '2-digit', 'long', 'short', 'narrow'
+    month: 'short', // 'numeric', '2-digit', 'long', 'short', 'narrow'
     day: 'numeric',
-    hour: 'numeric',
-    minute: '2-digit',
-    second: '2-digit',
-    timeZoneName: 'short' // Exibe o nome da Time Zone (opcional)
   };
 
   // Formata a data para uma string legível usando as opções
@@ -67,9 +58,9 @@ function exibirDataAtual() {
 
   // Atualiza o conteúdo do elemento HTML com a data formatada
   if (dataAtualElemento) { // Verifica se o elemento foi encontrado
-    dataAtualElemento.innerHTML = `Data de hoje: ${dataFormatada}`; // Inclui o texto "Data de hoje:"
+    dataAtualElemento.innerHTML = `>> Data: <strong>${dataFormatada}</strong>`;
   };
-  return dataFormatada; // Retorna a data formatada (opcional, mas útil)
+    return dataFormatada; // Retorna a data formatada (opcional, mas útil)
 };
 
 // Chama a função para exibir a data assim que a página carrega

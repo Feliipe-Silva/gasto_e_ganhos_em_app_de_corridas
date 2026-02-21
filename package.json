@@ -1,0 +1,24 @@
+{
+  "name": "gasto_e_ganhos_em_app_de_corridas",
+  "version": "1.0.0",
+  "description": "Projeto de calculos para motorista de aplicativos. Intenção em ajudar aqueles que gostaria de saber por quanto saiu seu **kilometro diário, seus gastos com combútivel**, e quanto saiu seu **valor de lucro líquido!**",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Feliipe-Silva/gasto_e_ganhos_em_app_de_corridas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Feliipe-Silva/gasto_e_ganhos_em_app_de_corridas/issues"
+  },
+  "homepage": "https://github.com/Feliipe-Silva/gasto_e_ganhos_em_app_de_corridas#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
