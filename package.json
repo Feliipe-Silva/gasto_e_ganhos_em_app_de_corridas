@@ -19,6 +19,8 @@
   },
   "homepage": "https://github.com/Feliipe-Silva/gasto_e_ganhos_em_app_de_corridas#readme",
   "dependencies": {
-    "express": "^5.2.1"
+    "express": "^5.2.1",
+    "mysql2": "^3.17.4",
+    "sequelize": "^6.37.7"
   }
 }
