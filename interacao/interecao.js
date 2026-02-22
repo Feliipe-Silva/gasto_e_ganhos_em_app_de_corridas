@@ -22,7 +22,6 @@ function calcular() {
   let consumo_em_litros = total_km_valor / combustivel;
   let custo_diario = consumo_em_litros * valor_do_litro;
 
-
   let valor_bruto = valor_99pop + valor_uber;
   let valor_liquido = valor_bruto - custo_diario;
   let km_rodados = valor_liquido / total_km_valor;
@@ -38,6 +37,21 @@ function calcular() {
   } else {
     lucro_ou_perda.innerHTML = ` -- <strong id="parabens">(PARABÉNS)</strong> Obteve lucro!`
   };
+
+
+  const dadosParaSalvar = {
+    valor_bruto: valor_bruto,
+    valor_liquido: valor_liquido,
+    valor_por_km: km_rodados,
+    media_consumo: combustivel,
+    resultado: km_rodados <= 1.50 ? "Prejuízo" : "Lucro" // O Model exige essa STRING
+  };
+
+  fetch('http://localhost:3000/salvar', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(dadosParaSalvar)
+  }).then(res => res.json()).then(aviso => console.log("Salvo!", aviso));
 };
 
 
