@@ -10,7 +10,7 @@ app.use(cors()); // Libera o site para falar com a API
 
 app.get("/historicos", (req, res) => {
     // Aqui vou acessar o historicos!
-    res.send('Olá, tudo bem?');
+    // res.send('Olá, tudo bem?');
 });
 
 app.post("/salvar", async (req, res) => {

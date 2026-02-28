@@ -10,8 +10,6 @@ function calcular() {
 
   let real_km = window.document.getElementById('real_km');
   let res = window.document.getElementById('res');
-
-  let consumo_diario = window.document.getElementById('consumo_diario');
   let litros_em_R$ = window.document.getElementById('litros_em_R$');
 
   let total_km_valor = Number(total_km.value); 
@@ -33,18 +31,16 @@ function calcular() {
 
   if (km_rodados.toFixed(2) <= Number(1.50)) {
     lucro_ou_perda.innerHTML = ` -- <strong>(ATENÇÃO)</strong> Obteve prejuízo!!!`
-    
   } else {
     lucro_ou_perda.innerHTML = ` -- <strong id="parabens">(PARABÉNS)</strong> Obteve lucro!`
   };
-
 
   const dadosParaSalvar = {
     valor_bruto: valor_bruto,
     valor_liquido: valor_liquido,
     valor_por_km: km_rodados,
     media_consumo: combustivel,
-    resultado: km_rodados <= 1.50 ? "Prejuízo" : "Lucro" // O Model exige essa STRING
+    resultado: km_rodados <= 1.50 ? "Prejuízo" : "Lucro"
   };
 
   fetch('http://localhost:3000/salvar', {
